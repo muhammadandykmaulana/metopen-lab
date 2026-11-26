@@ -1,0 +1,19 @@
+== Perintah yang dibutuhkan
+  [ok]  python3 -> /usr/local/bin/python3
+  [ok]  psql -> /usr/bin/psql
+  [ok]  pg_dump -> /usr/bin/pg_dump
+  [ok]  PostgreSQL 16 di /usr/lib/postgresql/16/bin (postgres (PostgreSQL) 16.15 (Ubuntu 16.15-0ubuntu0.24.04.1))
+  [ok]  libpq.so.5
+== Python
+  versi 3.13.18
+  [ok]  cryptography 50.0.1
+  [ok]  matplotlib 3.11.2
+== Prosesor
+  Intel(R) Xeon(R) Processor @ 2.10GHz | 2 vCPU | RAM 7 GB
+  [ok]  instruksi AES-NI tersedia (flag 'aes')
+== Port 5433 (harus bebas sebelum langkah 01)
+  [ok]  port 5433 bebas
+== Ruang disk bebas di /var/lib:
+/dev/vda        252G   13G   30G  31% /
+
+Siap lanjut.

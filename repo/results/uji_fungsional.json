@@ -1,0 +1,69 @@
+{
+ "lulus": 9,
+ "total": 9,
+ "uji": [
+  {
+   "no": 1,
+   "skenario": "Enkripsi lalu dekripsi NIK",
+   "harapan": "Hasil dekripsi sama persis dengan NIK asli",
+   "aktual": "panjang ciphertext 44 byte; hasil dekripsi sama",
+   "status": "Valid"
+  },
+  {
+   "no": 2,
+   "skenario": "Enkripsi NIK yang sama dua kali",
+   "harapan": "Dua ciphertext berbeda (nonce acak)",
+   "aktual": "ciphertext 1 a7736329b86de940..., ciphertext 2 98425d6322d7b383...",
+   "status": "Valid"
+  },
+  {
+   "no": 3,
+   "skenario": "Ubah 1 byte ciphertext lalu dekripsi",
+   "harapan": "Dekripsi ditolak (InvalidTag)",
+   "aktual": "ditolak: InvalidTag",
+   "status": "Valid"
+  },
+  {
+   "no": 4,
+   "skenario": "Pindahkan ciphertext NIK ke baris pegawai lain",
+   "harapan": "Dekripsi ditolak karena AAD tidak cocok",
+   "aktual": "ditolak: InvalidTag (AAD berisi NIP baris asal)",
+   "status": "Valid"
+  },
+  {
+   "no": 5,
+   "skenario": "Cari NIK yang ada lewat blind index",
+   "harapan": "Tepat 1 data kembali dan isinya benar",
+   "aktual": "1 baris kembali (id 169782), isi benar",
+   "status": "Valid"
+  },
+  {
+   "no": 6,
+   "skenario": "Cari NIK yang tidak ada",
+   "harapan": "Tidak ada data kembali",
+   "aktual": "0 baris kembali",
+   "status": "Valid"
+  },
+  {
+   "no": 7,
+   "skenario": "Periksa hasil pg_dump (1.000 sampel)",
+   "harapan": "Nilai asli tidak ditemukan di dump B (kontrol: ditemukan di dump A)",
+   "aktual": "dump A: NIK 1000, telepon 1000, gaji 1000 | dump B: NIK 0, telepon 0, gaji 0",
+   "status": "Valid"
+  },
+  {
+   "no": 8,
+   "skenario": "Bandingkan isi A dan B (1.000 baris acak)",
+   "harapan": "Setelah didekripsi, isi B sama dengan A",
+   "aktual": "1000/1000 baris sama",
+   "status": "Valid"
+  },
+  {
+   "no": 9,
+   "skenario": "Tambah data di B lalu baca kembali",
+   "harapan": "Data terbaca kembali dengan benar",
+   "aktual": "id 500001 terbaca benar, lalu dihapus lagi",
+   "status": "Valid"
+  }
+ ]
+}

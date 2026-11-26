@@ -1,0 +1,10 @@
+[1] Membuat peran dan basis data (N = 500.000 baris)
+[2] Data dummy dibuat: 500000 baris, seed 2026 (9.5 dtk)
+[3] Basis data A dimuat apa adanya (2.1 dtk)
+[4] Basis data B: 500000 baris dienkripsi di aplikasi (12.6 dtk, waktu kripto murni 5.5 dtk), lalu dimuat (3.4 dtk)
+[5] Indeks dibuat dan VACUUM ANALYZE selesai (3.3 dtk)
+[6] Ukuran tabel (pelengkap):
+      basis data       baris   tabel MB  indeks MB  total MB
+      pegawai_a       500000       73.1       49.5     122.7
+      pegawai_b       500000      130.2       58.3     188.6
+Selesai dalam 31.4 dtk. Hasil: results/setup.json

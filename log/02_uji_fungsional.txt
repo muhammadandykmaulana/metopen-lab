@@ -1,0 +1,20 @@
+  [LULUS] 1. Enkripsi lalu dekripsi NIK
+          -> panjang ciphertext 44 byte; hasil dekripsi sama
+  [LULUS] 2. Enkripsi NIK yang sama dua kali
+          -> ciphertext 1 a7736329b86de940..., ciphertext 2 98425d6322d7b383...
+  [LULUS] 3. Ubah 1 byte ciphertext lalu dekripsi
+          -> ditolak: InvalidTag
+  [LULUS] 4. Pindahkan ciphertext NIK ke baris pegawai lain
+          -> ditolak: InvalidTag (AAD berisi NIP baris asal)
+  [LULUS] 5. Cari NIK yang ada lewat blind index
+          -> 1 baris kembali (id 169782), isi benar
+  [LULUS] 6. Cari NIK yang tidak ada
+          -> 0 baris kembali
+  [LULUS] 7. Periksa hasil pg_dump (1.000 sampel)
+          -> dump A: NIK 1000, telepon 1000, gaji 1000 | dump B: NIK 0, telepon 0, gaji 0
+  [LULUS] 8. Bandingkan isi A dan B (1.000 baris acak)
+          -> 1000/1000 baris sama
+  [LULUS] 9. Tambah data di B lalu baca kembali
+          -> id 500001 terbaca benar, lalu dihapus lagi
+
+Hasil: 9/9 uji valid

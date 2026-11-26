@@ -1,0 +1,6 @@
+COPY public.pegawai (id, nip, nama, jabatan, unit_kerja, nik, no_telepon, gaji_pokok, dibuat_pada) FROM stdin;
+1	199709212025072803	Ratna Wibowo	Pengelola Keuangan	Bidang Perencanaan	1708296109979848	089530911417	1775200	2026-01-01 00:00:00
+2	197807092021091654	Eko Maulana	Analis Kepegawaian	Subbagian Umum	6412260907786167	08588844729	3725000	2026-01-01 00:00:00
+3	199202132024102897	Yogi Setiawan	Analis Kepegawaian	Bidang Data dan Informasi	8204145302928297	089669788093	2545400	2026-01-01 00:00:00
+4	197112202005021642	Siti Permana	Pengadministrasi Umum	Subbagian Keuangan	7416052012717899	089586488766	3027300	2026-01-01 00:00:00
+5	197411202017042267	Yogi Gunawan	Analis Kebijakan	Bidang Data dan Informasi	7617306011748021	089668045717	6217600	2026-01-01 00:00:00

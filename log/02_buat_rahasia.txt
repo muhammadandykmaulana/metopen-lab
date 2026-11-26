@@ -1,0 +1,4 @@
+dbpass.json dibuat
+kunci.env dibuat (2 kunci acak 32 byte, berbeda)
+OK. secrets/ berisi: dbpass.json, kunci.env
+Muat kunci ke environment sebelum langkah berikutnya:  source secrets/kunci.env

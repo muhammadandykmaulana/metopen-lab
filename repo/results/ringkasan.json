@@ -1,0 +1,237 @@
+{
+ "meta": {
+  "lingkungan": {
+   "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+   "vcpu": 2,
+   "ram_gb": 7.8,
+   "aes_ni": true,
+   "os": "Ubuntu 24.04.5 LTS",
+   "kernel": "6.18.44-fc-v819",
+   "postgresql": "16.15 (Ubuntu 16.15-0ubuntu0.24.04.1)",
+   "shared_buffers": "2GB",
+   "python": "3.13.18",
+   "cryptography": "50.0.1"
+  },
+  "N": 500000,
+  "PUTARAN": 5,
+  "ULANG": 1000,
+  "PEMANASAN": 100,
+  "ULANG_P2C": 30,
+  "SEED": 2026,
+  "durasi_detik": 1146.7
+ },
+ "kelompok": {
+  "A_P1": {
+   "n": 5000,
+   "rata": 0.2074,
+   "median": 0.1918,
+   "p95": 0.2787,
+   "p99": 0.4562,
+   "kripto_rata": 0.0,
+   "porsi_kripto_persen": 0.0,
+   "median_per_putaran": [
+    0.1774,
+    0.1946,
+    0.1972,
+    0.1837,
+    0.217
+   ],
+   "cv_median_persen": 6.9934
+  },
+  "A_P2": {
+   "n": 5000,
+   "rata": 0.2025,
+   "median": 0.1885,
+   "p95": 0.2608,
+   "p99": 0.496,
+   "kripto_rata": 0.0,
+   "porsi_kripto_persen": 0.0,
+   "median_per_putaran": [
+    0.1915,
+    0.1911,
+    0.1733,
+    0.1829,
+    0.2024
+   ],
+   "cv_median_persen": 5.1504
+  },
+  "A_P3": {
+   "n": 5000,
+   "rata": 2.1733,
+   "median": 2.2675,
+   "p95": 2.7632,
+   "p99": 3.9963,
+   "kripto_rata": 0.0,
+   "porsi_kripto_persen": 0.0,
+   "median_per_putaran": [
+    2.2259,
+    2.2926,
+    2.4087,
+    2.1925,
+    1.8386
+   ],
+   "cv_median_persen": 8.7313
+  },
+  "A_P4": {
+   "n": 5000,
+   "rata": 0.5434,
+   "median": 0.4671,
+   "p95": 1.0117,
+   "p99": 1.7314,
+   "kripto_rata": 0.0,
+   "porsi_kripto_persen": 0.0,
+   "median_per_putaran": [
+    0.5784,
+    0.5106,
+    0.5042,
+    0.4234,
+    0.3966
+   ],
+   "cv_median_persen": 13.5308
+  },
+  "B_P1": {
+   "n": 5000,
+   "rata": 0.219,
+   "median": 0.2039,
+   "p95": 0.3102,
+   "p99": 0.5423,
+   "kripto_rata": 0.0109,
+   "porsi_kripto_persen": 4.9832,
+   "median_per_putaran": [
+    0.2016,
+    0.1911,
+    0.2195,
+    0.1708,
+    0.2337
+   ],
+   "cv_median_persen": 10.7702
+  },
+  "B_P3": {
+   "n": 5000,
+   "rata": 2.3857,
+   "median": 2.4914,
+   "p95": 3.2708,
+   "p99": 4.522,
+   "kripto_rata": 0.253,
+   "porsi_kripto_persen": 10.6069,
+   "median_per_putaran": [
+    2.6002,
+    2.5464,
+    2.6329,
+    2.0662,
+    2.3289
+   ],
+   "cv_median_persen": 8.7341
+  },
+  "B_P4": {
+   "n": 5000,
+   "rata": 0.718,
+   "median": 0.6177,
+   "p95": 1.3528,
+   "p99": 2.1503,
+   "kripto_rata": 0.0374,
+   "porsi_kripto_persen": 5.204,
+   "median_per_putaran": [
+    0.7691,
+    0.5609,
+    0.7078,
+    0.5255,
+    0.6467
+   ],
+   "cv_median_persen": 14.0451
+  },
+  "Bb_P2": {
+   "n": 5000,
+   "rata": 0.2459,
+   "median": 0.2105,
+   "p95": 0.4385,
+   "p99": 0.6955,
+   "kripto_rata": 0.0227,
+   "porsi_kripto_persen": 9.2386,
+   "median_per_putaran": [
+    0.2605,
+    0.1918,
+    0.2098,
+    0.1951,
+    0.2288
+   ],
+   "cv_median_persen": 11.6483
+  },
+  "Bc_P2": {
+   "n": 150,
+   "rata": 6882.6891,
+   "median": 6842.4415,
+   "p95": 8189.7277,
+   "p99": 8847.8932,
+   "kripto_rata": 718.3442,
+   "porsi_kripto_persen": 10.437,
+   "median_per_putaran": [
+    6972.1928,
+    7016.5377,
+    6654.2641,
+    6480.4107,
+    6793.1437
+   ],
+   "cv_median_persen": 2.9378
+  }
+ },
+ "rm1": {
+  "P1": {
+   "delta_rata_persen": 5.593056894889103,
+   "delta_p95_persen": 11.302475780409033,
+   "U": 14482550.0,
+   "z": 13.73,
+   "p": 6.2806076417343234e-43,
+   "cliffs_delta": 0.159,
+   "keputusan": "H0 ditolak"
+  },
+  "P3": {
+   "delta_rata_persen": 9.773156030000468,
+   "delta_p95_persen": 18.370005790387957,
+   "U": 15461772.0,
+   "z": 20.52,
+   "p": 1.4649184726543791e-93,
+   "cliffs_delta": 0.237,
+   "keputusan": "H0 ditolak"
+  },
+  "P4": {
+   "delta_rata_persen": 32.13102686786897,
+   "delta_p95_persen": 33.71552831867154,
+   "U": 17942670.0,
+   "z": 37.71,
+   "p": 3.955288286278e-311,
+   "cliffs_delta": 0.435,
+   "keputusan": "H0 ditolak"
+  }
+ },
+ "rm2": {
+  "kruskal_wallis": {
+   "H": 1677.1,
+   "df": 2,
+   "p": 0.0,
+   "keputusan": "H0 ditolak"
+  },
+  "alpha_bonferroni": 0.016666666666666666,
+  "Bb_vs_A": {
+   "U": 17646121.5,
+   "z": 35.65,
+   "p": 2.2245624400089037e-278,
+   "cliffs_delta": 0.412,
+   "berbeda": true
+  },
+  "Bc_vs_Bb": {
+   "U": 750000.0,
+   "z": 20.9,
+   "p": 5.36051581786686e-97,
+   "cliffs_delta": 1.0,
+   "berbeda": true
+  },
+  "Bc_vs_A": {
+   "U": 750000.0,
+   "z": 20.9,
+   "p": 5.359766355460851e-97,
+   "cliffs_delta": 1.0,
+   "berbeda": true
+  }
+ }
+}
